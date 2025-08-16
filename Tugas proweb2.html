@@ -1,0 +1,61 @@
+<DOCTYPE html>
+  <html>
+    <head>
+      <title>Form Registrasi</title>
+    </head>
+    <body>
+         
+           <h1>formulir pendaftaran siswa</h1
+       
+       <form action="proses.php" Method="POST" enctype="multipart/form data">
+       <label for="nama" name="nama" required><br><br>
+       
+       <label for="email">email:></label><br>
+       <input type="email" id="email" name="email" required><br><br>
+       
+       <label for="password">password</label><br>
+       <input type="password" id="password" name"password" required><br><br>
+       
+       
+       <label>jenis kelamin:</label><br>
+       <input type=name "radio" name="gender" value="laki laki" required> laki laki
+       <input type=name "radio" name="gender" value="Perempuan"> Perempuan<br><br>
+       
+       <label>hobi:</label>
+       <br>
+       <input type="checkbox" name="hobi[]" value="bermain game"> bermain game
+     
+       <br>
+       <input type="checkbox" name="hobi[]"
+       value="bermain bola"> bermain bola
+    
+       <br>
+       <input type="checkbox" name="hobi[]" value="bermain badminton"> bermain badminton
+      <br>
+       <br>
+       
+       <label for="kelas">pilih kelas:</label>
+       <br>
+       <seleect name="kelas" id=kelas required>
+ 
+        <option value="XI RPL 1">XI RPL 1 </option>
+        <option vaue="XI RPL 2">XI RPL 2</option>
+    </seleect><br><br>
+    
+<label for="foto">Foto siswa: </label>
+<br>
+
+<input type="file" name="foto" accept="image/*"><br><br>
+
+<label for="alamat">bakat & minat: </label><br>
+<textarea name="alamat" id="alamat" rows="4" cols="40"
+
+required></textarea><br><br>
+
+<input type="submit" value="Kirim">
+</form>
+       </label>
+       </form>
+    </body>
+  </html>
+</DOCTYPE>
